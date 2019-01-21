@@ -7,55 +7,47 @@ ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
 ENT.Name = "" -- name of the nextbot
 ENT.Class = "" -- class of the nextbot (usually the name of the folder)
 ENT.Category = "" -- in what category does the nextbot appear?
-ENT.Models = { -- list of models, add as many as you want
-  "models/Kleiner.mdl"
-}
-ENT.Skins = {0} -- list of skins, add as many as you want
-ENT.ModelScale = 1 -- model scale on spawn
-ENT.Killicon = { -- killicon
-  icon = "HUD/killicons/default",
-  color = Color(255, 80, 0, 255)
-}
-ENT.RagdollOnDeath = true -- does the nextbot ragdoll on death or just gets removed?
-ENT.EnableBodyMoveXY = false -- whether or not to use ENT:BodyMoveXY
-ENT.AmbientSounds = {} -- list of sounds to play
+ENT.Models = {"models/Kleiner.mdl"}
+ENT.Skins = {0}
+ENT.ModelScale = 1
+ENT.RagdollOnDeath = true
+ENT.EnableBodyMoveXY = false
+ENT.AmbientSounds = {}
 
 -- Stats --
-ENT.MaxHealth = 100 -- maximum health
-ENT.HealthRegen = 0 -- how much health does the nextbot regen every second
-ENT.Radius = 10000 -- entities further away will be ignored by the nextbot
-ENT.Omniscient = false -- whether or not the nextbot needs to spot entities to attack them
-ENT.ForgetTime = 10 -- after how long will the nextbot lose an entity it's following?
-ENT.Flight = false -- whether or not the nextbot can fly
-ENT.FlightMaxPitch = 45 -- max pitch up
-ENT.FlightMinPitch = 45 -- max pitch down
+ENT.MaxHealth = 100
+ENT.HealthRegen = 0
+ENT.Radius = 10000
+ENT.Omniscient = false
+ENT.ForgetTime = 10
+ENT.Flight = false
+ENT.FlightMaxPitch = 45
+ENT.FlightMinPitch = 45
 
 -- Relationships --
-ENT.Factions = { -- list of factions, add as many as you want
-  "DrGBase"
-}
-ENT.AlliedWithSelfFactions = true -- whether or not the nextbot is allied with its factions by default
-ENT.KnowAlliesPosition = false -- whether or not the nextbot always knows where its allies are
-ENT.Frightening = true -- whether or not entities that the nextbot hates are afraid of it
-ENT.EnemyReach = 250 -- at which range does the nextbot consider it has reached its enemy
-ENT.KeepDistance = 0 -- minimum distance between the nextbot and an enemy
-ENT.AvoidRadius = 250 -- minimum distance between the nextbot and an entity it is scared of
-ENT.AllyReach = 250 -- at which range does the nextbot consider it has reached an ally
+ENT.Factions = {}
+ENT.AlliedWithSelfFactions = true
+ENT.KnowAlliesPosition = false
+ENT.Frightening = false
+ENT.EnemyReach = 250
+ENT.KeepDistance = 0
+ENT.AvoidRadius = 250
+ENT.AllyReach = 250
 
 -- Awareness --
-ENT.SightFOV = 150 -- field of view
-ENT.SightRange = 6000 -- view distance
-ENT.EyeBone = "" -- use this to link the eyes to a bone
-ENT.EyeOffset = Vector(0, 0, 0) -- eyes offset
-ENT.HearingRange = 250 -- from how far can the nextbot hear sounds?
-ENT.HearingRangeBullets = 5000 -- from how far can the nextbot hear gunshots?
+ENT.SightFOV = 150
+ENT.SightRange = 6000
+ENT.EyeBone = ""
+ENT.EyeOffset = Vector(0, 0, 0)
+ENT.HearingRange = 250
+ENT.HearingRangeBullets = 5000
 
 -- Possession --
-ENT.PossessionEnabled = true -- can this nextbot be possessed?
+ENT.PossessionEnabled = false
 ENT.Possession = {
-  distance = 100, -- camera distance from nextbot
-  offset = Vector(0, 30, 20), -- camera origin offset
-  binds = {} -- list of binds
+  distance = 100,
+  offset = Vector(0, 0, 20),
+  binds = {}
 }
 
 if SERVER then
