@@ -68,7 +68,7 @@ if SERVER then
 
   -- AI --
   function ENT:OnStateChange(oldstate, newstate) end
-  function ENT:OnAvoidEntity() end
+  function ENT:OnAvoidEntity(ent) end
   function ENT:OnPursueEnemy(enemy) end
   function ENT:EnemyInRange(enemy) end
   function ENT:FetchDestination() end
@@ -77,7 +77,7 @@ if SERVER then
 
   -- Movement --
   function ENT:GroundSpeed(state) end
-  function ENT:FlightSpeed() end
+  function ENT:FlightSpeed(state) end
 
   -- Possession --
   function ENT:OnPossess(ply) end
