@@ -4,9 +4,9 @@ if not DrGBase then return end -- return if DrGBase isn't installed
 ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
 
 -- Misc --
-ENT.Name = "" -- name of the nextbot
-ENT.Class = "" -- class of the nextbot (usually the name of the folder)
-ENT.Category = "" -- in what category does the nextbot appear?
+ENT.Name = ""
+ENT.Class = ""
+ENT.Category = ""
 ENT.Models = {"models/Kleiner.mdl"}
 ENT.Skins = {0}
 ENT.ModelScale = 1
