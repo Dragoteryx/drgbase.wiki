@@ -34,7 +34,7 @@ ENT.KeepDistance = 0
 ENT.AvoidRadius = 250
 ENT.AllyReach = 250
 
--- Awareness --
+-- Detection --
 ENT.SightFOV = 150
 ENT.SightRange = 6000
 ENT.EyeBone = ""
