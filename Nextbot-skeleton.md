@@ -38,9 +38,9 @@ ENT.AlliedWithSelfFactions = true -- whether or not the nextbot is allied with i
 ENT.KnowAlliesPosition = false -- whether or not the nextbot always knows where its allies are
 ENT.Frightening = true -- whether or not entities that the nextbot hates are afraid of it
 ENT.EnemyReach = 250 -- at which range does the nextbot consider it has reached its enemy
-ENT.KeepDistance = 125 -- minimum distance between the nextbot and an enemy
+ENT.KeepDistance = 0 -- minimum distance between the nextbot and an enemy
 ENT.AvoidRadius = 250 -- minimum distance between the nextbot and an entity it is scared of
-ENT.AllyReach = 0 -- at which range does the nextbot consider it has reached an ally
+ENT.AllyReach = 250 -- at which range does the nextbot consider it has reached an ally
 
 -- Awareness --
 ENT.SightFOV = 150 -- field of view
