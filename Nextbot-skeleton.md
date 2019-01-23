@@ -23,6 +23,7 @@ ENT.ForgetTime = 10
 ENT.Flight = false
 ENT.FlightMaxPitch = 45
 ENT.FlightMinPitch = 45
+ENT.FallDamage = false
 
 -- Relationships --
 ENT.Factions = {}
