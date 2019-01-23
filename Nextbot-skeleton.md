@@ -30,9 +30,10 @@ ENT.AlliedWithSelfFactions = true
 ENT.KnowAlliesPosition = false
 ENT.Frightening = false
 ENT.EnemyReach = 250
-ENT.KeepDistance = 0
-ENT.AvoidRadius = 250
+--ENT.EnemyStop = ENT.EnemyReach
+ENT.EnemyAvoid = 0
 ENT.AllyReach = 250
+ENT.ScaredAvoid = 500
 
 -- Detection --
 ENT.SightFOV = 150
