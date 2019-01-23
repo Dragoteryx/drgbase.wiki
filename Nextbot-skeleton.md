@@ -72,6 +72,8 @@ if SERVER then
   -- Movement --
   function ENT:GroundSpeed(state) end
   function ENT:FlightSpeed(state) end
+  --function ENT:CanMove(possessor) end
+  --function ENT:HandleStuck() end
 
   -- Possession --
   function ENT:OnPossess(ply) end
@@ -113,8 +115,6 @@ if SERVER then
   function ENT:OnLeaveGround() end
   function ENT:OnNavAreaChanged(old, new) end
   function ENT:OnOtherKilled(ent) end
-
-  --function ENT:HandleStuck() end
 
 else
 
