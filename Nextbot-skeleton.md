@@ -11,7 +11,7 @@ ENT.Models = {"models/Kleiner.mdl"}
 ENT.Skins = {0}
 ENT.ModelScale = 1
 ENT.RagdollOnDeath = true
-ENT.EnableBodyMoveXY = false
+ENT.AnimationType = DRGBASE_ANIMTYPE_SIMPLE
 ENT.AmbientSounds = {}
 
 -- Stats --
@@ -41,6 +41,7 @@ ENT.SightFOV = 150
 ENT.SightRange = 6000
 ENT.EyeBone = ""
 ENT.EyeOffset = Vector(0, 0, 0)
+ENT.EyeAngle = Angle(0, 0, 0)
 ENT.HearingRange = 250
 ENT.HearingRangeBullets = 5000
 
