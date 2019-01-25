@@ -7,12 +7,16 @@ ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
 ENT.Name = ""
 ENT.Class = ""
 ENT.Category = ""
-ENT.Models = {"models/Kleiner.mdl"}
+ENT.Models = {"models/player/kleiner.mdl"}
 ENT.Skins = {0}
 ENT.ModelScale = 1
 ENT.RagdollOnDeath = true
 ENT.AnimationType = DRGBASE_ANIMTYPE_SIMPLE
 ENT.AmbientSounds = {}
+ENT.HeadYaw = "head_yaw"
+ENT.HeadPitch = "head_pitch"
+ENT.AimYaw = "weapon_yaw"
+ENT.AimPitch = "weapon_pitch"
 
 -- Stats --
 ENT.MaxHealth = 100
@@ -47,11 +51,8 @@ ENT.HearingRangeBullets = 5000
 
 -- Possession --
 ENT.PossessionEnabled = false
-ENT.Possession = {
-  distance = 100,
-  offset = Vector(0, 0, 20),
-  binds = {}
-}
+ENT.PossessionViews = {}
+ENT.PossessionBinds = {}
 
 if SERVER then
 
