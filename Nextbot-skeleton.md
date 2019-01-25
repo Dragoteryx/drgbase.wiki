@@ -79,6 +79,7 @@ if SERVER then
   -- Possession --
   function ENT:OnPossess(ply) end
   function ENT:OnDispossess(ply) end
+  function ENT:PossessionThink() end
   function ENT:PossessionGroundSpeed(sprint) end
   function ENT:PossessionFlightSpeed(sprint) end
 
