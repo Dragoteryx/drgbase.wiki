@@ -17,6 +17,10 @@ ENT.HeadYaw = "head_yaw"
 ENT.HeadPitch = "head_pitch"
 ENT.AimYaw = "weapon_yaw"
 ENT.AimPitch = "weapon_pitch"
+ENT.Killicon = {
+  icon = "HUD/killicons/default",
+  color = Color(255, 80, 0, 255)
+}
 
 -- Stats --
 ENT.MaxHealth = 100
