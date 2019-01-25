@@ -131,6 +131,7 @@ else
   -- Possession --
   function ENT:OnPossess(ply) end
   function ENT:OnDispossess(ply) end
+  function ENT:PossessionThink() end
   function ENT:PossessionHUD() end
   function ENT:PossessionRender() end
 
