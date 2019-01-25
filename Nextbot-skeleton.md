@@ -64,7 +64,7 @@ if SERVER then
   function ENT:CustomInitialize() end -- use this instead of ENT:Initialize()
   function ENT:CustomThink() end -- use this instead of ENT:Think()
   function ENT:CustomBehaviour() end -- use this instead of ENT:RunBehaviour()
-  function ENT:Use(ply) end
+  function ENT:Use(ply, ent) end
 
   -- AI --
   function ENT:OnStateChange(oldstate, newstate) end
