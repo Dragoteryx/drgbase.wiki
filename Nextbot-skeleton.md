@@ -28,10 +28,13 @@ ENT.HealthRegen = 0
 ENT.Radius = 10000
 ENT.Omniscient = false
 ENT.ForgetTime = 10
+ENT.FallDamage = false
+
+-- Flight --
 ENT.Flight = false
 ENT.FlightMaxPitch = 45
 ENT.FlightMinPitch = 45
-ENT.FallDamage = false
+ENT.FlightMatchPitch = false
 
 -- Relationships --
 ENT.Factions = {}
