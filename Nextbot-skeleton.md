@@ -74,7 +74,7 @@ if SERVER then
   -- Movement --
   function ENT:GroundSpeed(state) end
   function ENT:FlightSpeed(state) end
-  --function ENT:CanMove(possessor) end
+  --function ENT:CanMove(ply) end
   --function ENT:HandleStuck() end
 
   -- Possession --
