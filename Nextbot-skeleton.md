@@ -97,9 +97,9 @@ if SERVER then
   -- Hooks --
   function ENT:OnSpawn() end
   function ENT:OnTakeDamage(dmg, hitgroups, bone) end -- use this instead of ENT:OnInjured()
-  function ENT:AfterTakeDamage(dmg, delay) end
-  function ENT:OnDeath(dmg) end -- use this instead of ENT:OnKilled()
-  function ENT:DoOnDeath(dmg, delay) end
+  function ENT:AfterTakeDamage(dmg, hitgroups, bone, delay) end
+  function ENT:OnDeath(dmg, hitgroups, bone) end -- use this instead of ENT:OnKilled()
+  function ENT:DoOnDeath(dmg, hitgroups, bone, delay) end
   function ENT:OnHealthChange(old, new) end
   --function ENT:OnFallDamage(zvelocity, waterlevel) end
 
