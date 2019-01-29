@@ -39,7 +39,7 @@ ENT.FlightMatchPitch = false
 -- Relationships --
 ENT.Factions = {}
 ENT.AlliedWithSelfFactions = true
-ENT.KnowAlliesPosition = false
+ENT.CommunicateWithAllies = false
 ENT.Frightening = false
 ENT.EnemyReach = 250
 --ENT.EnemyStop = ENT.EnemyReach
@@ -56,8 +56,15 @@ ENT.EyeAngle = Angle(0, 0, 0)
 ENT.HearingRange = 250
 ENT.HearingRangeBullets = 5000
 
+-- Weapons --
+ENT.UseWeapons = false
+ENT.WeaponAttachmentLH = "Anim_Attachment_LH"
+ENT.WeaponAttachmentRH = "Anim_Attachment_RH"
+ENT.DropWeaponOnDeath = false
+
 -- Possession --
 ENT.PossessionEnabled = false
+ENT.PossessionRemote = true
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
