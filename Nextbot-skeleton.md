@@ -71,7 +71,8 @@ if SERVER then
 
   -- AI --
   function ENT:OnStateChange(oldstate, newstate) end
-  function ENT:OnAvoidEntity(ent) end
+  function ENT:OnAvoidScaredOf(ent) end
+  function ENT:OnAvoidEnemy(enemy) end
   function ENT:OnPursueEnemy(enemy) end
   function ENT:EnemyInRange(enemy) end
   function ENT:FetchDestination() end
