@@ -32,26 +32,26 @@ ENT.FallDamage = false
 
 -- Movements --
 ENT.RunSpeed = 200
-ENT.RunSequence = "run_all_01"
+ENT.RunAnimation = ACT_HL2MP_RUN
 ENT.RunAnimRate = 1
 ENT.WalkSpeed = 100
-ENT.WalkSequence = "walk_all"
+ENT.WalkAnimation = ACT_HL2MP_WALK
 ENT.WalkAnimRate = 1
-ENT.IdleSequence = "idle_all_01"
+ENT.IdleAnimation = ACT_HL2MP_IDLE
 ENT.IdleAnimRate = 1
-ENT.JumpSequence = "jump_knife"
+ENT.JumpAnimation = ACT_HL2MP_JUMP_KNIFE
 ENT.JumpAnimRate = 1
 
 -- Climbing --
 ENT.ClimbLadders = false
 ENT.ClimbWalls = false
 ENT.ClimbSpeed = 100
-ENT.ClimbSequence = "zombie_climb_loop"
+ENT.ClimbAnimation = ACT_ZOMBIE_CLIMB_UP
 ENT.ClimbAnimRate = 1
 ENT.StopClimbing = 0
-ENT.StartClimbSequence = ""
+ENT.StartClimbAnimation = ""
 ENT.StartClimbAnimRate = 1
-ENT.StopClimbSequence = "zombie_climb_end"
+ENT.StopClimbAnimation = ""
 ENT.StopClimbAnimRate = 1
 
 -- Relationships --
