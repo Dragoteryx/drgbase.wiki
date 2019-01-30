@@ -106,6 +106,7 @@ if SERVER then
   function ENT:FetchDestination() end
   function ENT:MovingToDestination(pos) end
   function ENT:ReachedDestination(pos) end
+  function ENT:ShouldSprint() end
 
   -- Movement --
   --function ENT:CanMove(ply) end
