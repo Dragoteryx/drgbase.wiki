@@ -114,9 +114,6 @@ if SERVER then
   function ENT:OnDispossess(ply) end
   function ENT:PossessionThink(ply, tr) end
 
-  -- Animations --
-  --function ENT:SyncAnimation(speed) end
-
   -- Hooks --
   function ENT:OnSpawn() end
   function ENT:OnTakeDamage(dmg, hitgroups, bone) end -- use this instead of ENT:OnInjured()
