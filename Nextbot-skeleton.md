@@ -30,11 +30,29 @@ ENT.Omniscient = false
 ENT.ForgetTime = 10
 ENT.FallDamage = false
 
--- Flight --
-ENT.Flight = false
-ENT.FlightMaxPitch = 45
-ENT.FlightMinPitch = 45
-ENT.FlightMatchPitch = false
+-- Movements --
+ENT.RunSpeed = 200
+ENT.RunSequence = "run_all_01"
+ENT.RunAnimRate = 1
+ENT.WalkSpeed = 100
+ENT.WalkSequence = "walk_all"
+ENT.WalkAnimRate = 1
+ENT.IdleSequence = "idle_all_01"
+ENT.IdleAnimRate = 1
+ENT.JumpSequence = "jump_knife"
+ENT.JumpAnimRate = 1
+
+-- Climbing --
+ENT.ClimbLadders = false
+ENT.ClimbWalls = false
+ENT.ClimbSpeed = 100
+ENT.ClimbSequence = "zombie_climb_loop"
+ENT.ClimbAnimRate = 1
+ENT.StopClimbing = 0
+ENT.StartClimbSequence = ""
+ENT.StartClimbAnimRate = 1
+ENT.StopClimbSequence = "zombie_climb_end"
+ENT.StopClimbAnimRate = 1
 
 -- Relationships --
 ENT.Factions = {}
@@ -47,6 +65,13 @@ ENT.EnemyAvoid = 0
 ENT.AllyReach = 250
 ENT.ScaredAvoid = 500
 
+-- Weapons --
+ENT.UseWeapons = false
+ENT.Weapons = {}
+ENT.WeaponAttachmentLH = "Anim_Attachment_LH"
+ENT.WeaponAttachmentRH = "Anim_Attachment_RH"
+ENT.DropWeaponOnDeath = false
+
 -- Detection --
 ENT.SightFOV = 150
 ENT.SightRange = 6000
@@ -55,12 +80,6 @@ ENT.EyeOffset = Vector(0, 0, 0)
 ENT.EyeAngle = Angle(0, 0, 0)
 ENT.HearingRange = 250
 ENT.HearingRangeBullets = 5000
-
--- Weapons --
-ENT.UseWeapons = false
-ENT.WeaponAttachmentLH = "Anim_Attachment_LH"
-ENT.WeaponAttachmentRH = "Anim_Attachment_RH"
-ENT.DropWeaponOnDeath = false
 
 -- Possession --
 ENT.PossessionEnabled = false
@@ -87,8 +106,9 @@ if SERVER then
   function ENT:ReachedDestination(pos) end
 
   -- Movement --
-  function ENT:GroundSpeed(state) end
-  function ENT:FlightSpeed(state) end
+  --function ENT:GroundSpeed(state) end
+  --function ENT:FlightSpeed(state) end
+  --function ENT:ClimbSpeed(state) end
   --function ENT:CanMove(ply) end
   --function ENT:HandleStuck() end
 
@@ -96,11 +116,12 @@ if SERVER then
   function ENT:OnPossess(ply) end
   function ENT:OnDispossess(ply) end
   function ENT:PossessionThink(ply, tr) end
-  function ENT:PossessionGroundSpeed(sprint) end
-  function ENT:PossessionFlightSpeed(sprint) end
+  --function ENT:PossessionGroundSpeed(sprint) end
+  --function ENT:PossessionFlightSpeed(sprint) end
+  --function ENT:PossessionClimbSpeed(sprint) end
 
   -- Animations --
-  function ENT:SyncAnimation(speed, onground, flying) end
+  --function ENT:SyncAnimation(speed) end
 
   -- Hooks --
   function ENT:OnSpawn() end
