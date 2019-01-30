@@ -64,10 +64,12 @@ ENT.EnemyReach = 250
 ENT.EnemyAvoid = 0
 ENT.AllyReach = 250
 ENT.ScaredAvoid = 500
+ENT.AttackScared = false
 
 -- Weapons --
 ENT.UseWeapons = false
 ENT.Weapons = {}
+ENT.WeaponAccuracy = 1
 ENT.WeaponAttachmentLH = "Anim_Attachment_LH"
 ENT.WeaponAttachmentRH = "Anim_Attachment_RH"
 ENT.DropWeaponOnDeath = false
