@@ -106,9 +106,6 @@ if SERVER then
   function ENT:ReachedDestination(pos) end
 
   -- Movement --
-  --function ENT:GroundSpeed(state) end
-  --function ENT:FlightSpeed(state) end
-  --function ENT:ClimbingSpeed(state) end
   --function ENT:CanMove(ply) end
   --function ENT:HandleStuck() end
 
@@ -116,9 +113,6 @@ if SERVER then
   function ENT:OnPossess(ply) end
   function ENT:OnDispossess(ply) end
   function ENT:PossessionThink(ply, tr) end
-  --function ENT:PossessionGroundSpeed(sprint) end
-  --function ENT:PossessionFlightSpeed(sprint) end
-  --function ENT:PossessionClimbingSpeed(sprint) end
 
   -- Animations --
   --function ENT:SyncAnimation(speed) end
