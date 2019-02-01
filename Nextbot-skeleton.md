@@ -32,21 +32,21 @@ ENT.FallDamage = false
 
 -- Movements --
 ENT.RunSpeed = 200
-ENT.RunAnimation = ACT_HL2MP_RUN
+ENT.RunAnimation = ACT_RUN
 ENT.RunAnimRate = 1
 ENT.WalkSpeed = 100
-ENT.WalkAnimation = ACT_HL2MP_WALK
+ENT.WalkAnimation = ACT_WALK
 ENT.WalkAnimRate = 1
-ENT.IdleAnimation = ACT_HL2MP_IDLE
+ENT.IdleAnimation = ACT_IDLE
 ENT.IdleAnimRate = 1
-ENT.JumpAnimation = ACT_HL2MP_JUMP_KNIFE
+ENT.JumpAnimation = ACT_JUMP
 ENT.JumpAnimRate = 1
 
 -- Climbing --
 ENT.ClimbLadders = false
 ENT.ClimbWalls = false
 ENT.ClimbSpeed = 100
-ENT.ClimbAnimation = ACT_ZOMBIE_CLIMB_UP
+ENT.ClimbAnimation = ""
 ENT.ClimbAnimRate = 1
 ENT.StopClimb = 0
 ENT.StartClimbAnimation = ""
