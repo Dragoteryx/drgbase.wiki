@@ -112,6 +112,9 @@ if SERVER then
   -- Movement --
   --function ENT:CanMove(ply) end
   --function ENT:HandleStuck() end
+  function ENT:OnStartClimbing(ladder) end
+  function ENT:WhileClimbing(ladder, state, data) end
+  function ENT:OnStopClimbing(ladder) end
 
   -- Possession --
   function ENT:OnPossess(ply) end
@@ -125,7 +128,7 @@ if SERVER then
   function ENT:OnDeath(dmg, hitgroups, bone) end -- use this instead of ENT:OnKilled()
   function ENT:DoOnDeath(dmg, hitgroups, bone, delay) end
   function ENT:OnHealthChange(old, new) end
-  --function ENT:OnFallDamage(zvelocity, waterlevel) end
+  function ENT:OnFallDamage(dmg) end
 
   function ENT:OnPlayerContact(ply) end -- use these instead of ENT:OnContact()
   function ENT:OnNPCContact(npc) end
