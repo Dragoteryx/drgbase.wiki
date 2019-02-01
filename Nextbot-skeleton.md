@@ -11,7 +11,7 @@ ENT.Models = {"models/player/kleiner.mdl"}
 ENT.Skins = {0}
 ENT.ModelScale = 1
 ENT.RagdollOnDeath = true
-ENT.AnimationType = DRGBASE_ANIMTYPE_SIMPLE
+ENT.AnimationType = DRGBASE_ANIMTYPE_DIRECTION
 ENT.AmbientSounds = {}
 ENT.HeadYaw = "head_yaw"
 ENT.HeadPitch = "head_pitch"
@@ -48,7 +48,7 @@ ENT.ClimbWalls = false
 ENT.ClimbSpeed = 100
 ENT.ClimbAnimation = ACT_ZOMBIE_CLIMB_UP
 ENT.ClimbAnimRate = 1
-ENT.StopClimbing = 0
+ENT.StopClimb = 0
 ENT.StartClimbAnimation = ""
 ENT.StartClimbAnimRate = 1
 ENT.StopClimbAnimation = ""
@@ -73,6 +73,7 @@ ENT.WeaponAccuracy = 1
 ENT.WeaponAttachmentLH = "Anim_Attachment_LH"
 ENT.WeaponAttachmentRH = "Anim_Attachment_RH"
 ENT.DropWeaponOnDeath = false
+ENT.AcceptPlayerWeapons = false
 
 -- Detection --
 ENT.SightFOV = 150
