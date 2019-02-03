@@ -87,8 +87,6 @@ ENT.HearingRangeBullets = 5000
 
 -- Possession --
 ENT.PossessionEnabled = false
-ENT.PossessionRemote = true
-ENT.PossessionDataDelay = 0
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
