@@ -26,8 +26,6 @@ ENT.Killicon = {
 ENT.MaxHealth = 100
 ENT.HealthRegen = 0
 ENT.Radius = 10000
-ENT.Omniscient = false
-ENT.ForgetTime = 10
 ENT.FallDamage = false
 
 -- Movements --
@@ -76,6 +74,9 @@ ENT.DropWeaponOnDeath = false
 ENT.AcceptPlayerWeapons = false
 
 -- Detection --
+ENT.Omniscient = false
+ENT.PursueTime = 10
+ENT.SearchTime = 50
 ENT.SightFOV = 150
 ENT.SightRange = 6000
 ENT.EyeBone = ""
@@ -86,6 +87,8 @@ ENT.HearingRangeBullets = 5000
 
 -- Possession --
 ENT.PossessionEnabled = false
+ENT.PossessionRemote = true
+ENT.PossessionDataDelay = 0
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
