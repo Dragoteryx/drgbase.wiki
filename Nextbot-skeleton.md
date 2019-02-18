@@ -11,8 +11,8 @@ ENT.Models = {"models/player/kleiner.mdl"}
 ENT.Skins = {0}
 ENT.ModelScale = 1
 ENT.RagdollOnDeath = true
-ENT.AnimationType = DRGBASE_ANIMTYPE_DIRECTION
-ENT.AmbientSounds = {}
+ENT.AnimMatchSpeed = true
+ENT.AnimMatchDirection = true
 ENT.HeadYaw = "head_yaw"
 ENT.HeadPitch = "head_pitch"
 ENT.AimYaw = "aim_yaw"
@@ -21,6 +21,7 @@ ENT.Killicon = {
   icon = "HUD/killicons/default",
   color = Color(255, 80, 0, 255)
 }
+ENT.AmbientSounds = {}
 
 -- Stats --
 ENT.MaxHealth = 100
@@ -73,7 +74,7 @@ ENT.FlightBackward = false
 ENT.FlightUp = false
 ENT.FlightDown = false
 
--- Relationships --
+-- AI --
 ENT.Factions = {}
 ENT.AlliedWithSelfFactions = true
 ENT.CommunicateWithAllies = false
@@ -109,6 +110,7 @@ ENT.HearingRangeBullets = 5000
 -- Possession --
 ENT.PossessionEnabled = false
 ENT.PossessionPrompt = true
+ENT.PossessionRemote = true
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
