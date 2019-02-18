@@ -52,6 +52,27 @@ ENT.StartClimbAnimRate = 1
 ENT.StopClimbAnimation = ""
 ENT.StopClimbAnimRate = 1
 
+-- Flight --
+ENT.Flight = false
+ENT.FlightSpeed = 300
+ENT.FlightAnimation = ACT_JUMP
+ENT.FlightAnimRate = 1
+ENT.FlightUpAnimation = ""
+ENT.FlightUpPitchThreshold = math.huge
+ENT.FlightUpAnimRate = 1
+ENT.FlightDownAnimation = ""
+ENT.FlightDownPitchThreshold = -math.huge
+ENT.FlightDownAnimRate = 1
+ENT.FlightHoverAnimation = ""
+ENT.FlightHoverAnimRate = 1
+ENT.FlightMaxPitch = 45
+ENT.FlightMinPitch = -45
+ENT.FlightMatchPitch = false
+ENT.FlightStrafe = false
+ENT.FlightBackward = false
+ENT.FlightUp = false
+ENT.FlightDown = false
+
 -- Relationships --
 ENT.Factions = {}
 ENT.AlliedWithSelfFactions = true
@@ -87,6 +108,7 @@ ENT.HearingRangeBullets = 5000
 
 -- Possession --
 ENT.PossessionEnabled = false
+ENT.PossessionPrompt = true
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
