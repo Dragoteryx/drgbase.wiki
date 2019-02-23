@@ -10,6 +10,7 @@ ENT.Category = ""
 ENT.Models = {"models/player/kleiner.mdl"}
 ENT.Skins = {0}
 ENT.ModelScale = 1
+ENT.CollisionBounds = Vector(15, 15, 72)
 ENT.RagdollOnDeath = true
 ENT.AnimMatchSpeed = true
 ENT.AnimMatchDirection = true
