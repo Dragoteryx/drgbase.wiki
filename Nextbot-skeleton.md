@@ -12,6 +12,7 @@ ENT.Skins = {0}
 ENT.ModelScale = 1
 ENT.CollisionBounds = Vector(15, 15, 72)
 ENT.RagdollOnDeath = true
+ENT.RagdollCallback = function() end
 ENT.AnimMatchSpeed = true
 ENT.AnimMatchDirection = true
 ENT.HeadYaw = "head_yaw"
@@ -27,8 +28,31 @@ ENT.AmbientSounds = {}
 -- Stats --
 ENT.MaxHealth = 100
 ENT.HealthRegen = 0
-ENT.Radius = 10000
 ENT.FallDamage = false
+
+-- AI --
+ENT.PursueTime = 10
+ENT.ForgetTime = 20
+ENT.Factions = {}
+ENT.AlliedWithSelfFactions = true
+ENT.CommunicateWithAllies = false
+ENT.Frightening = false
+ENT.EnemyReach = 250
+--ENT.EnemyStop = ENT.EnemyReach
+ENT.EnemyAvoid = 0
+ENT.AllyReach = 250
+ENT.ScaredAvoid = 500
+ENT.AttackScared = false
+
+-- Detection --
+ENT.Omniscient = false
+ENT.SightFOV = 150
+ENT.SightRange = 6000
+ENT.EyeBone = ""
+ENT.EyeOffset = Vector(0, 0, 0)
+ENT.EyeAngle = Angle(0, 0, 0)
+ENT.HearingRange = 250
+ENT.HearingRangeBullets = 5000
 
 -- Movements --
 ENT.RunSpeed = 200
@@ -42,51 +66,6 @@ ENT.IdleAnimRate = 1
 ENT.JumpAnimation = ACT_JUMP
 ENT.JumpAnimRate = 1
 
--- Climbing --
-ENT.ClimbLadders = false
-ENT.ClimbWalls = false
-ENT.ClimbSpeed = 100
-ENT.ClimbAnimation = ACT_CLIMB_UP
-ENT.ClimbAnimRate = 1
-ENT.StopClimb = 0
-ENT.StartClimbAnimation = ""
-ENT.StartClimbAnimRate = 1
-ENT.StopClimbAnimation = ""
-ENT.StopClimbAnimRate = 1
-
--- Flight --
-ENT.Flight = false
-ENT.FlightSpeed = 300
-ENT.FlightAnimation = ACT_JUMP
-ENT.FlightAnimRate = 1
-ENT.FlightUpAnimation = ""
-ENT.FlightUpPitchThreshold = math.huge
-ENT.FlightUpAnimRate = 1
-ENT.FlightDownAnimation = ""
-ENT.FlightDownPitchThreshold = -math.huge
-ENT.FlightDownAnimRate = 1
-ENT.FlightHoverAnimation = ""
-ENT.FlightHoverAnimRate = 1
-ENT.FlightMaxPitch = 45
-ENT.FlightMinPitch = -45
-ENT.FlightMatchPitch = false
-ENT.FlightStrafe = false
-ENT.FlightBackward = false
-ENT.FlightUp = false
-ENT.FlightDown = false
-
--- AI --
-ENT.Factions = {}
-ENT.AlliedWithSelfFactions = true
-ENT.CommunicateWithAllies = false
-ENT.Frightening = false
-ENT.EnemyReach = 250
---ENT.EnemyStop = ENT.EnemyReach
-ENT.EnemyAvoid = 0
-ENT.AllyReach = 250
-ENT.ScaredAvoid = 500
-ENT.AttackScared = false
-
 -- Weapons --
 ENT.UseWeapons = false
 ENT.Weapons = {}
@@ -96,21 +75,10 @@ ENT.WeaponAttachmentRH = "Anim_Attachment_RH"
 ENT.DropWeaponOnDeath = false
 ENT.AcceptPlayerWeapons = false
 
--- Detection --
-ENT.Omniscient = false
-ENT.PursueTime = 10
-ENT.SearchTime = 50
-ENT.SightFOV = 150
-ENT.SightRange = 6000
-ENT.EyeBone = ""
-ENT.EyeOffset = Vector(0, 0, 0)
-ENT.EyeAngle = Angle(0, 0, 0)
-ENT.HearingRange = 250
-ENT.HearingRangeBullets = 5000
-
 -- Possession --
 ENT.PossessionEnabled = false
 ENT.PossessionPrompt = true
+ENT.PossessionRemote = true
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
