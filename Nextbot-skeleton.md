@@ -32,7 +32,7 @@ ENT.FallDamage = false
 
 -- AI --
 ENT.PursueTime = 10
-ENT.ForgetTime = 20
+ENT.SearchTime = 50
 ENT.Factions = {}
 ENT.AlliedWithSelfFactions = true
 ENT.CommunicateWithAllies = false
