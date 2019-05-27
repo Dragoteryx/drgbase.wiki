@@ -9,6 +9,7 @@ ENT.Category = "Other"
 ENT.Models = {"models/player/kleiner.mdl"}
 ENT.ModelScale = 1
 ENT.Skins = {0}
+ENT.BloodColor = BLOOD_COLOR_RED
 ENT.CollisionBounds = Vector(10, 10, 72)
 ENT.RagdollOnDeath = true
 ENT.OnSpawnSounds = {}
@@ -24,6 +25,7 @@ ENT.Footsteps = {}
 ENT.SpawnHealth = 100
 ENT.HealthRegen = 0
 ENT.FallDamage = false
+ENT.ShoveResistance = false
 ENT.DamageMultipliers = {}
 
 -- AI --
