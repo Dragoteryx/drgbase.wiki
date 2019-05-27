@@ -1,0 +1,144 @@
+This is a template file you can use to create your own nextbots:
+```lua
+if not DrGBase then return end -- return if DrGBase isn't installed
+ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
+
+-- Misc --
+ENT.Name = "Template"
+ENT.Category = "Other"
+ENT.Models = {"models/player/kleiner.mdl"}
+ENT.ModelScale = 1
+ENT.Skins = {0}
+ENT.CollisionBounds = Vector(10, 10, 72)
+ENT.RagdollOnDeath = true
+ENT.OnSpawnSounds = {}
+ENT.OnAttackSounds = {}
+ENT.OnHitSounds = {}
+ENT.OnMissSounds = {}
+ENT.OnDamageSounds = {}
+ENT.DamageSoundDelay = 0.25
+ENT.OnDeathSounds = {}
+ENT.Footsteps = {}
+
+-- Stats --
+ENT.SpawnHealth = 100
+ENT.HealthRegen = 0
+ENT.FallDamage = false
+ENT.DamageMultipliers = {}
+
+-- AI --
+ENT.BehaviourTree = "DefaultAI"
+ENT.Factions = {}
+ENT.Frightening = false
+ENT.AvoidAfraid = 500
+ENT.AttackAfraid = false
+ENT.AttackRange = 150
+ENT.EnemyTooFar = 100
+ENT.EnemyTooClose = 50
+ENT.AllyDamageTolerance = 0.25
+
+-- Locomotion --
+ENT.Acceleration = 400
+ENT.Deceleration = 400
+ENT.JumpHeight = 58
+ENT.StepHeight = 20
+ENT.MaxYawRate = 250
+ENT.DeathDropHeight = 200
+ENT.AvoidObstacles = true
+
+-- Movements/animations --
+ENT.WalkSpeed = 100
+ENT.WalkAnimation = ACT_WALK
+ENT.WalkAnimRate = 1
+ENT.RunSpeed = 200
+ENT.RunAnimation = ACT_RUN
+ENT.RunAnimRate = 1
+ENT.IdleAnimation = ACT_IDLE
+ENT.IdleAnimRate = 1
+ENT.JumpAnimation = ACT_JUMP
+ENT.JumpAnimRate = 1
+ENT.AnimMatchSpeed = true
+ENT.AnimMatchDirection = true
+
+-- Climbing --
+ENT.ClimbLadders = false
+ENT.ClimbLaddersUp = true
+ENT.ClimbLaddersUpMaxHeight = math.huge
+ENT.ClimbLaddersUpMinHeight = 0
+ENT.ClimbLaddersDown = false
+ENT.ClimbLaddersDownMaxHeight = math.huge
+ENT.ClimbLaddersDownMinHeight = 0
+ENT.ClimbSpeed = 100
+ENT.ClimbUpAnimation = ACT_CLIMB_UP
+ENT.ClimbDownAnimation = ACT_CLIMB_DOWN
+ENT.ClimbAnimRate = 1
+ENT.ClimbOffset = Vector(0, 0, 0)
+
+-- Detection --
+ENT.Omniscient = false
+ENT.SightFOV = 150
+ENT.SightRange = math.huge
+ENT.EyeBone = ""
+ENT.EyeOffset = Vector(0, 0, 0)
+ENT.EyeAngle = Angle(0, 0, 0)
+ENT.HearingCoefficient = 1
+ENT.SpottedAwarenessDecrease = 1/60
+ENT.LostAwarenessDecrease = 1
+ENT.AwarenessDecreaseDelay = 1
+
+-- Weapons --
+ENT.UseWeapons = false
+ENT.Weapons = {}
+ENT.WeaponAccuracy = 1
+ENT.WeaponAttachment = "Anim_Attachment_RH"
+ENT.DropWeaponOnDeath = false
+ENT.AcceptPlayerWeapons = false
+
+-- Possession --
+ENT.PossessionEnabled = false
+ENT.PossessionPrompt = true
+ENT.PossessionViews = {}
+ENT.PossessionBinds = {}
+
+if SERVER then
+
+  function ENT:CustomInitialize() end
+  function ENT:CustomThink() end
+
+  -- These hooks are called when the nextbot is attacking
+  function ENT:OnAttack(enemy) end
+  function ENT:OnChaseEnemy(enemy) end
+  function ENT:OnAvoidEnemy(enemy) end
+
+  -- Those hooks are called while the nextbot is patrolling
+  function ENT:OnReachedPatrol(pos) end
+  function ENT:WhilePatrolling(pos) end
+  function ENT:OnPatrolUnreachable(pos) end
+
+  function ENT:OnSpawn() end
+  function ENT:OnMove() end
+  function ENT:OnTurn() end
+  function ENT:OnIdle()
+    self:AddPatrolPos(self:RandomPos(1500))
+  end
+
+  -- Called outside the coroutine
+  function ENT:OnTakeDamage(dmg) end
+  function ENT:OnDeath(dmg) end
+
+  -- Called inside the coroutine
+  function ENT:AfterTakeDamage(dmg) end
+  function ENT:DoOnDeath(dmg) end
+
+else
+
+  function ENT:CustomInitialize() end
+  function ENT:CustomThink() end
+  function ENT:CustomDraw() end
+
+end
+
+-- DO NOT TOUCH --
+AddCSLuaFile()
+DrGBase.AddNextbot(ENT)
+```
