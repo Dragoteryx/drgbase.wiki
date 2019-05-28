@@ -109,16 +109,22 @@ if SERVER then
   function ENT:CustomInitialize() end
   function ENT:CustomThink() end
 
-  -- These hooks are called when the nextbot is attacking
+  -- These hooks are called when the nextbot is attacking (inside the coroutine)
   function ENT:OnAttack(enemy) end
   function ENT:OnChaseEnemy(enemy) end
   function ENT:OnAvoidEnemy(enemy) end
 
-  -- Those hooks are called while the nextbot is patrolling
+  -- These hooks are called while the nextbot is patrolling (inside the coroutine)
   function ENT:OnReachedPatrol(pos) end
   function ENT:WhilePatrolling(pos) end
   function ENT:OnPatrolUnreachable(pos) end
 
+  -- These hooks are called when the current enemy changes (outside the coroutine)
+  function ENT:OnNewEnemy(enemy) end
+  function ENT:OnEnemyChange(oldEnemy, newEnemy) end
+  function ENT:OnLastEnemy(enemy) end
+
+  -- Those hooks are called inside the coroutine
   function ENT:OnSpawn() end
   function ENT:OnMove() end
   function ENT:OnTurn() end
