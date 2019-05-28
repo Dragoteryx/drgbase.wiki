@@ -29,7 +29,7 @@ ENT.ShoveResistance = false
 ENT.DamageMultipliers = {}
 
 -- AI --
-ENT.BehaviourTree = "DefaultAI"
+ENT.BehaviourTree = "BaseAI"
 ENT.Factions = {}
 ENT.Frightening = false
 ENT.AvoidAfraid = 500
@@ -65,9 +65,11 @@ ENT.AnimMatchDirection = true
 -- Climbing --
 ENT.ClimbLadders = false
 ENT.ClimbLaddersUp = true
+ENT.LaddersUpDistance = 20
 ENT.ClimbLaddersUpMaxHeight = math.huge
 ENT.ClimbLaddersUpMinHeight = 0
 ENT.ClimbLaddersDown = false
+ENT.LaddersDownDistance = 20
 ENT.ClimbLaddersDownMaxHeight = math.huge
 ENT.ClimbLaddersDownMinHeight = 0
 ENT.ClimbSpeed = 100
