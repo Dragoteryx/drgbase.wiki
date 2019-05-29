@@ -86,7 +86,7 @@ ENT.EyeBone = ""
 ENT.EyeOffset = Vector(0, 0, 0)
 ENT.EyeAngle = Angle(0, 0, 0)
 ENT.HearingCoefficient = 1
-ENT.SpottedAwarenessDecrease = 60
+ENT.SpottedAwarenessDecrease = 30
 ENT.LostAwarenessDecrease = 1
 ENT.AwarenessDecreaseDelay = 1
 
