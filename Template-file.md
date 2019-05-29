@@ -86,7 +86,7 @@ ENT.EyeBone = ""
 ENT.EyeOffset = Vector(0, 0, 0)
 ENT.EyeAngle = Angle(0, 0, 0)
 ENT.HearingCoefficient = 1
-ENT.SpottedAwarenessDecrease = 1/60
+ENT.SpottedAwarenessDecrease = 60
 ENT.LostAwarenessDecrease = 1
 ENT.AwarenessDecreaseDelay = 1
 
@@ -101,6 +101,7 @@ ENT.AcceptPlayerWeapons = false
 -- Possession --
 ENT.PossessionEnabled = false
 ENT.PossessionPrompt = true
+ENT.PossessionMovement = POSSESSION_MOVE_NSEW
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
