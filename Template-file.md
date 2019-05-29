@@ -37,7 +37,9 @@ ENT.AttackAfraid = false
 ENT.AttackRange = 150
 ENT.EnemyTooFar = 100
 ENT.EnemyTooClose = 50
-ENT.AllyDamageTolerance = 0.25
+ENT.AllyDamageTolerance = 0.33
+ENT.AfraidDamageTolerance = 0.33
+ENT.NeutralDamageTolerance = 0.33
 
 -- Locomotion --
 ENT.Acceleration = 400
