@@ -135,11 +135,13 @@ if SERVER then
 
   -- Called outside the coroutine
   function ENT:OnTakeDamage(dmg) end
-  function ENT:OnDeath(dmg) end
+  function ENT:OnFatalDamage(dmg) end
+  
 
   -- Called inside the coroutine
-  function ENT:AfterTakeDamage(dmg) end
-  function ENT:DoOnDeath(dmg) end
+  function ENT:AfterTakeDamage(dmg, delay)
+  function ENT:OnDeath(dmg, delay) end
+  function ENT:OnDowned(dmg, delay) end
 
 else
 
