@@ -7,12 +7,18 @@ ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
 ENT.Name = "Template"
 ENT.Category = "Other"
 ENT.Models = {"models/player/kleiner.mdl"}
+ENT.VPhysics = false
 ENT.ModelScale = 1
 ENT.Skins = {0}
 ENT.BloodColor = BLOOD_COLOR_RED
 ENT.CollisionBounds = Vector(10, 10, 72)
 ENT.RagdollOnDeath = true
+
+-- Sounds --
 ENT.OnSpawnSounds = {}
+ENT.OnIdleSounds = {}
+ENT.IdleSoundDelay = 2
+ENT.ClientIdleSounds = false
 ENT.OnAttackSounds = {}
 ENT.OnHitSounds = {}
 ENT.OnMissSounds = {}
@@ -31,9 +37,9 @@ ENT.DamageMultipliers = {}
 -- AI --
 ENT.BehaviourTree = "BaseAI"
 ENT.Factions = {}
+ENT.Omniscient = false
+ENT.AwarenessDecrease = 30
 ENT.Frightening = false
-ENT.AvoidAfraid = 500
-ENT.AttackAfraid = false
 ENT.AttackRange = 150
 ENT.EnemyTooFar = 100
 ENT.EnemyTooClose = 50
@@ -65,6 +71,9 @@ ENT.AnimMatchSpeed = true
 ENT.AnimMatchDirection = true
 
 -- Climbing --
+ENT.ClimbLedges = false
+ENT.ClimbLedgesMaxHeight = math.huge
+ENT.ClimbLedgesMinHeight = 0
 ENT.ClimbLadders = false
 ENT.ClimbLaddersUp = true
 ENT.LaddersUpDistance = 20
@@ -81,16 +90,14 @@ ENT.ClimbAnimRate = 1
 ENT.ClimbOffset = Vector(0, 0, 0)
 
 -- Detection --
-ENT.Omniscient = false
 ENT.SightFOV = 150
 ENT.SightRange = math.huge
+ENT.MinLuminosity = 0.15
+ENT.MaxLuminosity = 1
 ENT.EyeBone = ""
 ENT.EyeOffset = Vector(0, 0, 0)
 ENT.EyeAngle = Angle(0, 0, 0)
 ENT.HearingCoefficient = 1
-ENT.SpottedAwarenessDecrease = 30
-ENT.LostAwarenessDecrease = 1
-ENT.AwarenessDecreaseDelay = 1
 
 -- Weapons --
 ENT.UseWeapons = false
@@ -139,7 +146,6 @@ if SERVER then
   function ENT:OnTakeDamage(dmg) end
   function ENT:OnFatalDamage(dmg) end
   
-
   -- Called inside the coroutine
   function ENT:AfterTakeDamage(dmg, delay)
   function ENT:OnDeath(dmg, delay) end
