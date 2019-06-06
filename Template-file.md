@@ -36,13 +36,16 @@ ENT.DamageMultipliers = {}
 
 -- AI --
 ENT.BehaviourTree = "BaseAI"
-ENT.Factions = {}
 ENT.Omniscient = false
 ENT.AwarenessDecrease = 30
+ENT.RangeAttackRange = 150
+ENT.MeleeAttackRange = 50
+ENT.ReachEnemyRange = 150
+ENT.AvoidEnemyRange = 100
+
+-- Relationships --
+ENT.Factions = {}
 ENT.Frightening = false
-ENT.AttackRange = 150
-ENT.EnemyTooFar = 100
-ENT.EnemyTooClose = 50
 ENT.AllyDamageTolerance = 0.33
 ENT.AfraidDamageTolerance = 0.33
 ENT.NeutralDamageTolerance = 0.33
@@ -120,7 +123,8 @@ if SERVER then
   function ENT:CustomThink() end
 
   -- These hooks are called when the nextbot is attacking (inside the coroutine)
-  function ENT:OnAttack(enemy) end
+  function ENT:OnMeleeAttack(enemy) end
+  function ENT:OnRangeAttack(enemy) end
   function ENT:OnChaseEnemy(enemy) end
   function ENT:OnAvoidEnemy(enemy) end
 
