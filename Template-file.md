@@ -15,13 +15,11 @@ ENT.CollisionBounds = Vector(10, 10, 72)
 ENT.RagdollOnDeath = true
 
 -- Sounds --
+DrGBase.IncludeFile("sounds.lua")
 ENT.OnSpawnSounds = {}
 ENT.OnIdleSounds = {}
 ENT.IdleSoundDelay = 2
 ENT.ClientIdleSounds = false
-ENT.OnAttackSounds = {}
-ENT.OnHitSounds = {}
-ENT.OnMissSounds = {}
 ENT.OnDamageSounds = {}
 ENT.DamageSoundDelay = 0.25
 ENT.OnDeathSounds = {}
@@ -37,11 +35,12 @@ ENT.DamageMultipliers = {}
 -- AI --
 ENT.BehaviourTree = "BaseAI"
 ENT.Omniscient = false
-ENT.AwarenessDecrease = 30
-ENT.RangeAttackRange = 150
-ENT.MeleeAttackRange = 50
+ENT.SpotDuration = 30
+ENT.RangeAttackRange = 300
+ENT.MeleeAttackRange = 150
 ENT.ReachEnemyRange = 150
 ENT.AvoidEnemyRange = 100
+ENT.FollowPlayers = false
 
 -- Relationships --
 ENT.Factions = {}
@@ -60,6 +59,7 @@ ENT.DeathDropHeight = 200
 ENT.AvoidObstacles = true
 
 -- Movements/animations --
+DrGBase.IncludeFile("movements.lua")
 ENT.WalkSpeed = 100
 ENT.WalkAnimation = ACT_WALK
 ENT.WalkAnimRate = 1
@@ -95,7 +95,7 @@ ENT.ClimbOffset = Vector(0, 0, 0)
 -- Detection --
 ENT.SightFOV = 150
 ENT.SightRange = math.huge
-ENT.MinLuminosity = 0.15
+ENT.MinLuminosity = 0
 ENT.MaxLuminosity = 1
 ENT.EyeBone = ""
 ENT.EyeOffset = Vector(0, 0, 0)
@@ -121,6 +121,7 @@ if SERVER then
 
   function ENT:CustomInitialize() end
   function ENT:CustomThink() end
+  function ENT:CustomUse() end
 
   -- These hooks are called when the nextbot is attacking (inside the coroutine)
   function ENT:OnMeleeAttack(enemy) end
@@ -141,7 +142,6 @@ if SERVER then
   -- Those hooks are called inside the coroutine
   function ENT:OnSpawn() end
   function ENT:OnMove() end
-  function ENT:OnTurn() end
   function ENT:OnIdle()
     self:AddPatrolPos(self:RandomPos(1500))
   end
@@ -159,6 +159,7 @@ else
 
   function ENT:CustomInitialize() end
   function ENT:CustomThink() end
+  function ENT:CustomUse() end
   function ENT:CustomDraw() end
 
 end
