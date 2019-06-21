@@ -4,18 +4,17 @@ if not DrGBase then return end -- return if DrGBase isn't installed
 ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
 
 -- Misc --
-ENT.Name = "Template"
+ENT.PrintName = "Template"
 ENT.Category = "Other"
 ENT.Models = {"models/player/kleiner.mdl"}
-ENT.VPhysics = false
 ENT.ModelScale = 1
 ENT.Skins = {0}
-ENT.BloodColor = BLOOD_COLOR_RED
 ENT.CollisionBounds = Vector(10, 10, 72)
+ENT.BloodColor = BLOOD_COLOR_RED
 ENT.RagdollOnDeath = true
+ENT.VPhysics = false
 
 -- Sounds --
-DrGBase.IncludeFile("sounds.lua")
 ENT.OnSpawnSounds = {}
 ENT.OnIdleSounds = {}
 ENT.IdleSoundDelay = 2
@@ -36,10 +35,10 @@ ENT.DamageMultipliers = {}
 ENT.BehaviourTree = "BaseAI"
 ENT.Omniscient = false
 ENT.SpotDuration = 30
-ENT.RangeAttackRange = 300
-ENT.MeleeAttackRange = 150
+ENT.RangeAttackRange = 0
+ENT.MeleeAttackRange = 0
 ENT.ReachEnemyRange = 150
-ENT.AvoidEnemyRange = 100
+ENT.AvoidEnemyRange = 75
 ENT.FollowPlayers = false
 
 -- Relationships --
@@ -59,7 +58,6 @@ ENT.DeathDropHeight = 200
 ENT.AvoidObstacles = true
 
 -- Movements/animations --
-DrGBase.IncludeFile("movements.lua")
 ENT.WalkSpeed = 100
 ENT.WalkAnimation = ACT_WALK
 ENT.WalkAnimRate = 1
@@ -77,6 +75,8 @@ ENT.AnimMatchDirection = true
 ENT.ClimbLedges = false
 ENT.ClimbLedgesMaxHeight = math.huge
 ENT.ClimbLedgesMinHeight = 0
+ENT.LedgeDetectionDistance = 20
+ENT.ClimbProps = false
 ENT.ClimbLadders = false
 ENT.ClimbLaddersUp = true
 ENT.LaddersUpDistance = 20
