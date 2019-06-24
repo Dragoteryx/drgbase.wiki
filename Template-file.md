@@ -107,7 +107,7 @@ ENT.AcceptPlayerWeapons = false
 -- Possession --
 ENT.PossessionEnabled = false
 ENT.PossessionPrompt = true
-ENT.PossessionMovement = POSSESSION_MOVE_NSEW
+ENT.PossessionMovement = POSSESSION_MOVE_FORWARD
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
