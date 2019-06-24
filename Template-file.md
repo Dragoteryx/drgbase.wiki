@@ -135,7 +135,6 @@ if SERVER then
 
   -- Those hooks are called inside the coroutine
   function ENT:OnSpawn() end
-  function ENT:OnMove() end
   function ENT:OnIdle()
     self:AddPatrolPos(self:RandomPos(1500))
   end
