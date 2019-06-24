@@ -20,6 +20,8 @@ ENT.DamageMultipliers = {}
 ENT.FallDamage = false
 
 -- Sounds --
+ENT.OnSpawnSounds = {}
+ENT.OnIdleSounds = {}
 ENT.IdleSoundDelay = 2
 ENT.ClientIdleSounds = false
 ENT.OnDamageSounds = {}
