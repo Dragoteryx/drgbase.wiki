@@ -7,16 +7,19 @@ ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
 ENT.PrintName = "Template"
 ENT.Category = "Other"
 ENT.Models = {"models/player/kleiner.mdl"}
-ENT.ModelScale = 1
 ENT.Skins = {0}
+ENT.ModelScale = 1
 ENT.CollisionBounds = Vector(10, 10, 72)
 ENT.BloodColor = BLOOD_COLOR_RED
 ENT.RagdollOnDeath = true
-ENT.VPhysics = false
+
+-- Stats --
+ENT.SpawnHealth = 100
+ENT.HealthRegen = 0
+ENT.DamageMultipliers = {}
+ENT.FallDamage = false
 
 -- Sounds --
-ENT.OnSpawnSounds = {}
-ENT.OnIdleSounds = {}
 ENT.IdleSoundDelay = 2
 ENT.ClientIdleSounds = false
 ENT.OnDamageSounds = {}
@@ -24,22 +27,14 @@ ENT.DamageSoundDelay = 0.25
 ENT.OnDeathSounds = {}
 ENT.Footsteps = {}
 
--- Stats --
-ENT.SpawnHealth = 100
-ENT.HealthRegen = 0
-ENT.FallDamage = false
-ENT.ShoveResistance = false
-ENT.DamageMultipliers = {}
-
 -- AI --
 ENT.BehaviourTree = "BaseAI"
 ENT.Omniscient = false
 ENT.SpotDuration = 30
 ENT.RangeAttackRange = 0
-ENT.MeleeAttackRange = 0
-ENT.ReachEnemyRange = 150
-ENT.AvoidEnemyRange = 75
-ENT.FollowPlayers = false
+ENT.MeleeAttackRange = 50
+ENT.ReachEnemyRange = 50
+ENT.AvoidEnemyRange = 0
 
 -- Relationships --
 ENT.Factions = {}
@@ -55,7 +50,6 @@ ENT.JumpHeight = 58
 ENT.StepHeight = 20
 ENT.MaxYawRate = 250
 ENT.DeathDropHeight = 200
-ENT.AvoidObstacles = true
 
 -- Movements/animations --
 ENT.WalkSpeed = 100
