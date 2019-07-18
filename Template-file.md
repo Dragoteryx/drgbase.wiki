@@ -46,18 +46,16 @@ ENT.AfraidDamageTolerance = 0.33
 ENT.NeutralDamageTolerance = 0.33
 
 -- Locomotion --
-ENT.Acceleration = 400
-ENT.Deceleration = 400
-ENT.JumpHeight = 58
+ENT.Acceleration = 1000
+ENT.Deceleration = 1000
+ENT.JumpHeight = 50
 ENT.StepHeight = 20
 ENT.MaxYawRate = 250
 ENT.DeathDropHeight = 200
 
--- Movements/animations --
-ENT.WalkSpeed = 100
+-- Animations --
 ENT.WalkAnimation = ACT_WALK
 ENT.WalkAnimRate = 1
-ENT.RunSpeed = 200
 ENT.RunAnimation = ACT_RUN
 ENT.RunAnimRate = 1
 ENT.IdleAnimation = ACT_IDLE
@@ -66,6 +64,11 @@ ENT.JumpAnimation = ACT_JUMP
 ENT.JumpAnimRate = 1
 ENT.AnimMatchSpeed = true
 ENT.AnimMatchDirection = true
+
+-- Movements --
+ENT.UseWalkframes = false
+ENT.WalkSpeed = 100
+ENT.RunSpeed = 200
 
 -- Climbing --
 ENT.ClimbLedges = false
@@ -90,7 +93,7 @@ ENT.ClimbOffset = Vector(0, 0, 0)
 
 -- Detection --
 ENT.SightFOV = 150
-ENT.SightRange = math.huge
+ENT.SightRange = 15000
 ENT.MinLuminosity = 0
 ENT.MaxLuminosity = 1
 ENT.EyeBone = ""
@@ -109,7 +112,8 @@ ENT.AcceptPlayerWeapons = false
 -- Possession --
 ENT.PossessionEnabled = false
 ENT.PossessionPrompt = true
-ENT.PossessionMovement = POSSESSION_MOVE_FORWARD
+ENT.PossessionCrosshair = false
+ENT.PossessionMovement = POSSESSION_MOVE_1DIR
 ENT.PossessionViews = {}
 ENT.PossessionBinds = {}
 
@@ -119,16 +123,16 @@ if SERVER then
   function ENT:CustomThink() end
   function ENT:CustomUse() end
 
-  -- These hooks are called when the nextbot is attacking (inside the coroutine)
+  -- These hooks are called when the nextbot has an enemy (inside the coroutine)
   function ENT:OnMeleeAttack(enemy) end
   function ENT:OnRangeAttack(enemy) end
   function ENT:OnChaseEnemy(enemy) end
   function ENT:OnAvoidEnemy(enemy) end
 
   -- These hooks are called while the nextbot is patrolling (inside the coroutine)
-  function ENT:OnReachedPatrol(pos) end
-  function ENT:WhilePatrolling(pos) end
+  function ENT:OnReachedPatrol(pos) end 
   function ENT:OnPatrolUnreachable(pos) end
+  function ENT:OnPatrolling(pos) end
 
   -- These hooks are called when the current enemy changes (outside the coroutine)
   function ENT:OnNewEnemy(enemy) end
