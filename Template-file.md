@@ -130,7 +130,9 @@ if SERVER then
   function ENT:OnAvoidEnemy(enemy) end
 
   -- These hooks are called while the nextbot is patrolling (inside the coroutine)
-  function ENT:OnReachedPatrol(pos) end 
+  function ENT:OnReachedPatrol(pos)
+    self:Wait(math.random(3, 7))
+  end 
   function ENT:OnPatrolUnreachable(pos) end
   function ENT:OnPatrolling(pos) end
 
@@ -146,7 +148,9 @@ if SERVER then
   end
 
   -- Called outside the coroutine
-  function ENT:OnTakeDamage(dmg) end
+  function ENT:OnTakeDamage(dmg)
+    self:SpotEntity(dmg:GetAttacker())
+  end
   function ENT:OnFatalDamage(dmg) end
   
   -- Called inside the coroutine
