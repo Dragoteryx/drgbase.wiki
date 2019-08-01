@@ -6,7 +6,7 @@ ENT.Base = "drgbase_nextbot" -- DO NOT TOUCH (obviously)
 -- Misc --
 ENT.PrintName = "Template"
 ENT.Category = "Other"
-ENT.Models = {"models/player/kleiner.mdl"}
+ENT.Models = {"models/Kleiner.mdl"}
 ENT.Skins = {0}
 ENT.ModelScale = 1
 ENT.CollisionBounds = Vector(10, 10, 72)
@@ -16,8 +16,8 @@ ENT.RagdollOnDeath = true
 -- Stats --
 ENT.SpawnHealth = 100
 ENT.HealthRegen = 0
-ENT.DamageMultipliers = {}
-ENT.FallDamage = false
+ENT.MinPhysDamage = 10
+ENT.MinFallDamage = 10
 
 -- Sounds --
 ENT.OnSpawnSounds = {}
@@ -27,6 +27,7 @@ ENT.ClientIdleSounds = false
 ENT.OnDamageSounds = {}
 ENT.DamageSoundDelay = 0.25
 ENT.OnDeathSounds = {}
+ENT.OnDownedSounds = {}
 ENT.Footsteps = {}
 
 -- AI --
@@ -40,6 +41,7 @@ ENT.AvoidEnemyRange = 0
 
 -- Relationships --
 ENT.Factions = {}
+ENT.DefaultRelationship = D_NU
 ENT.Frightening = false
 ENT.AllyDamageTolerance = 0.33
 ENT.AfraidDamageTolerance = 0.33
@@ -107,7 +109,7 @@ ENT.Weapons = {}
 ENT.WeaponAccuracy = 1
 ENT.WeaponAttachment = "Anim_Attachment_RH"
 ENT.DropWeaponOnDeath = false
-ENT.AcceptPlayerWeapons = false
+ENT.AcceptPlayerWeapons = true
 
 -- Possession --
 ENT.PossessionEnabled = false
@@ -148,15 +150,15 @@ if SERVER then
   end
 
   -- Called outside the coroutine
-  function ENT:OnTakeDamage(dmg)
+  function ENT:OnTakeDamage(dmg, hitgroup)
     self:SpotEntity(dmg:GetAttacker())
   end
-  function ENT:OnFatalDamage(dmg) end
+  function ENT:OnFatalDamage(dmg, hitgroup) end
   
   -- Called inside the coroutine
-  function ENT:AfterTakeDamage(dmg, delay) end
-  function ENT:OnDeath(dmg, delay) end
-  function ENT:OnDowned(dmg, delay) end
+  function ENT:AfterTakeDamage(dmg, delay, hitgroup) end
+  function ENT:OnDeath(dmg, delay, hitgroup) end
+  function ENT:OnDowned(dmg, delay, hitgroup) end
 
 else
 
