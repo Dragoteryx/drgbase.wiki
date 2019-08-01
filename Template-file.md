@@ -41,7 +41,6 @@ ENT.AvoidEnemyRange = 0
 
 -- Relationships --
 ENT.Factions = {}
-ENT.DefaultRelationship = D_NU
 ENT.Frightening = false
 ENT.AllyDamageTolerance = 0.33
 ENT.AfraidDamageTolerance = 0.33
