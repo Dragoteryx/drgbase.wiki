@@ -93,13 +93,13 @@ ENT.ClimbAnimRate = 1
 ENT.ClimbOffset = Vector(0, 0, 0)
 
 -- Detection --
+ENT.EyeBone = ""
+ENT.EyeOffset = Vector(0, 0, 0)
+ENT.EyeAngle = Angle(0, 0, 0)
 ENT.SightFOV = 150
 ENT.SightRange = 15000
 ENT.MinLuminosity = 0
 ENT.MaxLuminosity = 1
-ENT.EyeBone = ""
-ENT.EyeOffset = Vector(0, 0, 0)
-ENT.EyeAngle = Angle(0, 0, 0)
 ENT.HearingCoefficient = 1
 
 -- Weapons --
