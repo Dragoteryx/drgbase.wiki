@@ -63,8 +63,6 @@ ENT.IdleAnimation = ACT_IDLE
 ENT.IdleAnimRate = 1
 ENT.JumpAnimation = ACT_JUMP
 ENT.JumpAnimRate = 1
-ENT.AnimMatchSpeed = true
-ENT.AnimMatchDirection = true
 
 -- Movements --
 ENT.UseWalkframes = false
