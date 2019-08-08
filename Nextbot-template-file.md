@@ -122,7 +122,6 @@ if SERVER then
 
   function ENT:CustomInitialize() end
   function ENT:CustomThink() end
-  function ENT:CustomUse() end
 
   -- These hooks are called when the nextbot has an enemy (inside the coroutine)
   function ENT:OnMeleeAttack(enemy) end
@@ -174,7 +173,6 @@ else
 
   function ENT:CustomInitialize() end
   function ENT:CustomThink() end
-  function ENT:CustomUse() end
   function ENT:CustomDraw() end
 
 end
