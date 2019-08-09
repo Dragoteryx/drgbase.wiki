@@ -31,7 +31,6 @@ ENT.OnDownedSounds = {}
 ENT.Footsteps = {}
 
 -- AI --
-ENT.BehaviourTree = "BaseAI"
 ENT.Omniscient = false
 ENT.SpotDuration = 30
 ENT.RangeAttackRange = 0
