@@ -37,7 +37,7 @@ if SERVER then
 
   function ENT:OnContact(ent) end
   function ENT:OnTakeDamage(dmg) end
-  function ENT:OneDealtDamage(ent, dmg)
+  function ENT:OnDealtDamage(ent, dmg)
     if dmg:IsDamageType(DMG_CRUSH) then return true end
   end
 
