@@ -162,9 +162,9 @@ if SERVER then
   function ENT:OnFatalDamage(dmg, hitgroup) end
   
   -- Called inside the coroutine
-  function ENT:AfterTakeDamage(dmg, delay, hitgroup) end
-  function ENT:OnDeath(dmg, delay, hitgroup) end
-  function ENT:OnDowned(dmg, delay, hitgroup) end
+  function ENT:OnTookDamage(dmg, hitgroup) end
+  function ENT:OnDeath(dmg, hitgroup) end
+  function ENT:OnDowned(dmg, hitgroup) end
 
 else
 
