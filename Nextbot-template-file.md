@@ -146,7 +146,10 @@ if SERVER then
   end
   function ENT:OnLostSight(ent) end
   function ENT:OnSound(ent, sound)
-    self:SpotEntity(ent)
+    if not self:IsHostile(ent) then return end
+    if not self:HasSpotted(ent) then
+      self:AddPatrolSound(sound)
+    else self:SpotEntity(ent) end
   end
 
   -- Those hooks are called inside the coroutine
