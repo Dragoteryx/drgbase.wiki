@@ -138,20 +138,6 @@ if SERVER then
   function ENT:OnEnemyChange(oldEnemy, newEnemy) end
   function ENT:OnLastEnemy(enemy) end
 
-  -- Those hooks are called when the nextbots detects an entity (outside the coroutine)
-  function ENT:OnSpotted(ent) end
-  function ENT:OnLost(ent) end
-  function ENT:OnSight(ent)
-    self:SpotEntity(ent)
-  end
-  function ENT:OnLostSight(ent) end
-  function ENT:OnSound(ent, sound)
-    if not self:IsHostile(ent) then return end
-    if not self:HasSpotted(ent) then
-      self:AddPatrolSound(sound)
-    else self:SpotEntity(ent) end
-  end
-
   -- Those hooks are called inside the coroutine
   function ENT:OnSpawn() end
   function ENT:OnIdle()
